@@ -2,9 +2,12 @@
 
 ## Online Courses
 
+- <https://www.youtube.com/watch?v=d9xfB5qaOfg> (It's Free and very informative)  
+
 ## Online Documentation  
 
 ## Blogs, Sites and other stuff  
 
 - <https://abstraction.blog/2022/11/19/cks-cheatsheet#api-server-manifest-changes>  
-- <https://ronamosa.io/docs/study/CKS/>
+- <https://ronamosa.io/docs/study/CKS/>  
+- <https://itnext.io/cks-exam-series-5-imagepolicywebhook-8d09f1ceee70>  
