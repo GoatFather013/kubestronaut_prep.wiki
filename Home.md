@@ -7,5 +7,5 @@ Welcome to the kubestronaut_prep wiki!
 - [Introduction](Introduction)
 - [Getting Started](Getting-Started)
 - [Architecture](Architecture)
-- [API Documentation](API-Documentation)
+- [Sources](Sources)
 - [FAQ](FAQ)
