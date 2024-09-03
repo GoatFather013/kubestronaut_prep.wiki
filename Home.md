@@ -4,13 +4,13 @@ Welcome to the kubestronaut_prep wiki!
 
 ## Table of Contents
 
-- [Introduction](Introduction)
-- [Getting Started](Getting-Started)
-- [Architecture](Architecture)
-- [Sources](Sources)
-  - [KCNA](KCNA/KCNA-Sources.md)
-  - [KCSA](KCSA/KCSA-Sources.md)
-  - [CKA](CKA/CKA-Sources.md)
-  - [CKAD](CKAD/CKAD-Sources.md)
-  - [CKS](CKS/CKS-Sources.md)
-- [FAQ](FAQ)
+- [Introduction](Introductio.md)
+- [Getting Started](Getting-Started.md)
+- [Architecture](Architecture.md)
+- [Sources](sources/Sources.md)
+  - [KCNA](sources/KCNA/KCNA-Sources.md)
+  - [KCSA](sources/KCSA/KCSA-Sources.md)
+  - [CKA](sources/CKA/CKA-Sources.md)
+  - [CKAD](sources/CKAD/CKAD-Sources.md)
+  - [CKS](sources/CKS/CKS-Sources.md)
+- [FAQ](FAQ.md)
